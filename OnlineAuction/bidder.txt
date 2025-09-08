@@ -1,0 +1,5 @@
+Nandini,15,female,India
+Pooja,23,female,UK
+Vishva,20,female,India
+Het,18,male,Norway
+Jash,34,male,USA
